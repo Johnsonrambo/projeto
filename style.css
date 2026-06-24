@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#006633;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#004d26;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+footer{
+    background:#006633;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+/* CARROSSEL */
+
+.carousel{
+    width:100%;
+    height:400px;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide{
+    display:none;
+    position:relative;
+    width:100%;
+    height:400px;
+}
+
+.slide.active{
+    display:block;
+}
+
+.slide img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.caption{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:rgba(0,0,0,0.6);
+    color:white;
+    padding:15px;
+    font-size:18px;
+    text-align:center;
+}
+
+.foto-equipe{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:0 auto 15px auto;
+    border:4px solid #006633;
+}
+
+.foto-selecao{
+    width:100%;
+    max-width:900px;
+    height:auto;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+.foto-jogador{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+    margin:10px auto;
+    border:3px solid #006633;
+}
